@@ -1665,3 +1665,17 @@ This tip may only appear on the primary replica.
 [Data Compression: Strategy, Capacity Planning and Best Practices](https://docs.microsoft.com/previous-versions/sql/sql-server-2008/dd894051(v=sql.100))
 
 [The Curious Case of… tracking page compression success rates, a blog article by Paul Randal](https://www.sqlskills.com/blogs/paul/the-curious-case-of-tracking-page-compression-success-rates/)
+
+<hr>
+
+### tip_id: 1550
+
+**Recent high severity memory pressure found**. The data in the `details` column notes the lowest allocation potential memory during the interval, that is the amount of memory available for new memory allocations by the database engine. The list of top consuming memory clerks for the interval is included as well.
+
+Tune the query workload to consume less memory, or scale up to a service objective with more memory, or both.
+
+[What happens when memory resource limits are reached](https://docs.microsoft.com/azure/azure-sql/database/resource-limits-logical-server#memory)
+
+[sys.dm_os_memory_health_history](https://learn.microsoft.com/sql/relational-databases/system-dynamic-management-views/sys-dm-os-out-of-memory-events)
+
+[sys.dm_os_memory_clerks](https://learn.microsoft.com/sql/relational-databases/system-dynamic-management-views/sys-dm-os-memory-clerks-transact-sql)

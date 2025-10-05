@@ -1,3 +1,8 @@
+[v1.11](../../azure-sql-tips/releases/tag/v1.11)
+
+- Added a tip for high-severity memory pressure (1550)
+- Starting with this release, the minimum required database compatibility level is 130
+
 [v1.10](../../azure-sql-tips/releases/tag/v1.10)
 
 - Fixed the high query optimizations tip (1430) to correctly refer to query optimizations rather than query compilations
